@@ -1,0 +1,744 @@
+fileFormatVersion: 2
+guid: 88aad6aa5cca37a4c978764d5eeb5d23
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8559405786905306732
+    second: wing up_0
+  - first:
+      213: 7961060264388993141
+    second: wing up_1
+  - first:
+      213: -7576514066164277749
+    second: wing up_2
+  - first:
+      213: 2181143691343572730
+    second: wing up_3
+  - first:
+      213: -4704370844019689854
+    second: wing up_4
+  - first:
+      213: -7905777450946550755
+    second: wing up_5
+  - first:
+      213: -3752489906349151362
+    second: wing up_6
+  - first:
+      213: 6773936039216648841
+    second: wing up_7
+  - first:
+      213: -2282885481362740738
+    second: wing up_8
+  - first:
+      213: 8292417937925057092
+    second: wing up_9
+  - first:
+      213: -2481489994840291703
+    second: wing up_10
+  - first:
+      213: -592634017318796511
+    second: wing up_11
+  - first:
+      213: 2076817763104369522
+    second: wing up_12
+  - first:
+      213: -301153344340170502
+    second: wing up_13
+  - first:
+      213: -4279934659314916467
+    second: wing up_14
+  - first:
+      213: -6169509878127108912
+    second: wing up_15
+  - first:
+      213: -7291255613368993962
+    second: wing up_16
+  - first:
+      213: 1609086373394292016
+    second: wing up_17
+  - first:
+      213: -3415424069815906142
+    second: wing up_18
+  - first:
+      213: 9051498521326156608
+    second: wing up_19
+  - first:
+      213: 7725783340338476641
+    second: wing up_20
+  - first:
+      213: 1115758574757720953
+    second: wing up_21
+  - first:
+      213: 2149245422586590080
+    second: wing up_22
+  - first:
+      213: -1899626051708363459
+    second: wing up_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: wing up_0
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 448
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 499161759c1e63980800000000000000
+      internalID: -8559405786905306732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_1
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 447
+        width: 38
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5702266812e5b7e60800000000000000
+      internalID: 7961060264388993141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_2
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 448
+        width: 53
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e17825990dad690800000000000000
+      internalID: -7576514066164277749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_3
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 448
+        width: 93
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe2e9e81aaf44e10800000000000000
+      internalID: 2181143691343572730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_4
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 447
+        width: 49
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286708664a7b6beb0800000000000000
+      internalID: -4704370844019689854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_5
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 448
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14a9038b49094290800000000000000
+      internalID: -7905777450946550755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_6
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 388
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7be1dccf4a7cebc0800000000000000
+      internalID: -3752489906349151362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_7
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 402
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98299b410fad10e50800000000000000
+      internalID: 6773936039216648841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_8
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 307
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef92a7cffbf8150e0800000000000000
+      internalID: -2282885481362740738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_9
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 307
+        width: 56
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44aa91fed26941370800000000000000
+      internalID: 8292417937925057092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_10
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 307
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 986cbd74ff9ff8dd0800000000000000
+      internalID: -2481489994840291703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_11
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 306
+        width: 53
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12386eb408a86c7f0800000000000000
+      internalID: -592634017318796511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_12
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 306
+        width: 90
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27bae0980c652dc10800000000000000
+      internalID: 2076817763104369522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_13
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 174
+        width: 53
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af8eeaff0a612dbf0800000000000000
+      internalID: -301153344340170502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_14
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 167
+        width: 51
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83e6a97a1e9a94c0800000000000000
+      internalID: -4279934659314916467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_15
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 166
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc58fb047f716aa0800000000000000
+      internalID: -6169509878127108912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_16
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 280
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 657719e76a140da90800000000000000
+      internalID: -7291255613368993962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_17
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 165
+        width: 61
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d9613088f945610800000000000000
+      internalID: 1609086373394292016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_18
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 178
+        width: 82
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0dd4977e9f990d0800000000000000
+      internalID: -3415424069815906142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_19
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 244
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04b7e90c2f16d9d70800000000000000
+      internalID: 9051498521326156608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_20
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 199
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 166718cd30f773b60800000000000000
+      internalID: 7725783340338476641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_21
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 42
+        width: 24
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973b78f1388fb7f00800000000000000
+      internalID: 1115758574757720953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_22
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 29
+        width: 88
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 083786c1357a3dd10800000000000000
+      internalID: 2149245422586590080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: wing up_23
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 104
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d58ddab2c23a5e0800000000000000
+      internalID: -1899626051708363459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      wing up_0: -8559405786905306732
+      wing up_1: 7961060264388993141
+      wing up_10: -2481489994840291703
+      wing up_11: -592634017318796511
+      wing up_12: 2076817763104369522
+      wing up_13: -301153344340170502
+      wing up_14: -4279934659314916467
+      wing up_15: -6169509878127108912
+      wing up_16: -7291255613368993962
+      wing up_17: 1609086373394292016
+      wing up_18: -3415424069815906142
+      wing up_19: 9051498521326156608
+      wing up_2: -7576514066164277749
+      wing up_20: 7725783340338476641
+      wing up_21: 1115758574757720953
+      wing up_22: 2149245422586590080
+      wing up_23: -1899626051708363459
+      wing up_3: 2181143691343572730
+      wing up_4: -4704370844019689854
+      wing up_5: -7905777450946550755
+      wing up_6: -3752489906349151362
+      wing up_7: 6773936039216648841
+      wing up_8: -2282885481362740738
+      wing up_9: 8292417937925057092
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}

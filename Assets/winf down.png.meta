@@ -1,0 +1,744 @@
+fileFormatVersion: 2
+guid: 4d9df9a9c3560704d9b279395183a820
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2231170512149153182
+    second: winf down_0
+  - first:
+      213: -8154101431047279404
+    second: winf down_1
+  - first:
+      213: 7435802461523848422
+    second: winf down_2
+  - first:
+      213: -8902524293347107276
+    second: winf down_3
+  - first:
+      213: 4562346905606765591
+    second: winf down_4
+  - first:
+      213: 881509026998310594
+    second: winf down_5
+  - first:
+      213: 7442358511890619229
+    second: winf down_6
+  - first:
+      213: -472266034075775060
+    second: winf down_7
+  - first:
+      213: -5738635048692782332
+    second: winf down_8
+  - first:
+      213: 7112835544495255582
+    second: winf down_9
+  - first:
+      213: 8346910716811479286
+    second: winf down_10
+  - first:
+      213: 2518664916179301984
+    second: winf down_11
+  - first:
+      213: -5213074656592527914
+    second: winf down_12
+  - first:
+      213: 6964692497923046651
+    second: winf down_13
+  - first:
+      213: 4760679783720818383
+    second: winf down_14
+  - first:
+      213: -2090926493322540816
+    second: winf down_15
+  - first:
+      213: 4357591924644777699
+    second: winf down_16
+  - first:
+      213: 8833039971958405403
+    second: winf down_17
+  - first:
+      213: 9135076183995592972
+    second: winf down_18
+  - first:
+      213: -6259924246436636935
+    second: winf down_19
+  - first:
+      213: 4230542476052565283
+    second: winf down_20
+  - first:
+      213: 181879308050416772
+    second: winf down_21
+  - first:
+      213: 105003803931646915
+    second: winf down_22
+  - first:
+      213: -1138397097269904295
+    second: winf down_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: winf down_0
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 451
+        width: 24
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26af50e8d3a4901e0800000000000000
+      internalID: -2231170512149153182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_1
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 451
+        width: 88
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc2ce363ffc6de80800000000000000
+      internalID: -8154101431047279404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_2
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 451
+        width: 50
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ecaa1331f6413760800000000000000
+      internalID: 7435802461523848422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_3
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 309
+        width: 53
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e92c2a251e37480800000000000000
+      internalID: -8902524293347107276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_4
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 309
+        width: 51
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71c3bca9656b05f30800000000000000
+      internalID: 4562346905606765591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_5
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 309
+        width: 90
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6d8842acfbb3c00800000000000000
+      internalID: 881509026998310594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_6
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 309
+        width: 61
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b5850a2a1984760800000000000000
+      internalID: 7442358511890619229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_7
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 388
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf4e6f4b8c2279f0800000000000000
+      internalID: -472266034075775060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_8
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 307
+        width: 82
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40b6f0be3d54c50b0800000000000000
+      internalID: -5738635048692782332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_9
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 333
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1079670e3ed5b260800000000000000
+      internalID: 7112835544495255582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_10
+      rect:
+        serializedVersion: 2
+        x: 362
+        y: 308
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f80377b21f26d370800000000000000
+      internalID: 8346910716811479286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_11
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 175
+        width: 11
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0663b15956814f220800000000000000
+      internalID: 2518664916179301984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_12
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 185
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddf53a483077a7b0800000000000000
+      internalID: -5213074656592527914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_13
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 169
+        width: 96
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfcf7842dee87a060800000000000000
+      internalID: 6964692497923046651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_14
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 170
+        width: 56
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc610164a05511240800000000000000
+      internalID: 4760679783720818383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_15
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 169
+        width: 98
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f88e0abe698bf2e0800000000000000
+      internalID: -2090926493322540816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_16
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 170
+        width: 53
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee009894c6497c30800000000000000
+      internalID: 4357591924644777699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_17
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 170
+        width: 90
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1938671e03459a70800000000000000
+      internalID: 8833039971958405403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_18
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 73
+        width: 44
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c01303fb36f46ce70800000000000000
+      internalID: 9135076183995592972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 44
+        width: 38
+        height: 104
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f61a4a70184029a0800000000000000
+      internalID: -6259924246436636935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_20
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 29
+        width: 53
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d8054b7f7e5ba30800000000000000
+      internalID: 4230542476052565283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_21
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 31
+        width: 93
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 484c65c544a268200800000000000000
+      internalID: 181879308050416772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_22
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 49
+        width: 49
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb1961476c057100800000000000000
+      internalID: 105003803931646915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: winf down_23
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 75
+        width: 62
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95c34eb1fd99330f0800000000000000
+      internalID: -1138397097269904295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      winf down_0: -2231170512149153182
+      winf down_1: -8154101431047279404
+      winf down_10: 8346910716811479286
+      winf down_11: 2518664916179301984
+      winf down_12: -5213074656592527914
+      winf down_13: 6964692497923046651
+      winf down_14: 4760679783720818383
+      winf down_15: -2090926493322540816
+      winf down_16: 4357591924644777699
+      winf down_17: 8833039971958405403
+      winf down_18: 9135076183995592972
+      winf down_19: -6259924246436636935
+      winf down_2: 7435802461523848422
+      winf down_20: 4230542476052565283
+      winf down_21: 181879308050416772
+      winf down_22: 105003803931646915
+      winf down_23: -1138397097269904295
+      winf down_3: -8902524293347107276
+      winf down_4: 4562346905606765591
+      winf down_5: 881509026998310594
+      winf down_6: 7442358511890619229
+      winf down_7: -472266034075775060
+      winf down_8: -5738635048692782332
+      winf down_9: 7112835544495255582
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 21037, guid: 0000000000000000e000000000000000, type: 0}
